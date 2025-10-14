@@ -1,0 +1,11 @@
+# Core scientific libraries
+numpy
+pandas
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Jupyter environment (optional, if running notebook)
+jupyter
